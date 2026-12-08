@@ -1,0 +1,14 @@
+{
+  "alpha_grid": "0.0 to 1.0 by 0.1",
+  "n_seeds": 5,
+  "chance_parent": 0.25,
+  "k2_unseen_par_a0.0": 0.258,
+  "k2_unseen_par_a0.5": 0.904,
+  "k2_unseen_par_a0.9": 0.993,
+  "k2_seen_leaf_a0.0": 0.996,
+  "k2_seen_leaf_a0.5": 0.989,
+  "k2_seen_leaf_a0.9": 0.81,
+  "k2_consist_a0.5": 0.993,
+  "k1_unseen_par_a0.5": 0.794,
+  "k3_unseen_par_a0.5": 0.93
+}
